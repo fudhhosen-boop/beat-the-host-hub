@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat The Host — Official Links</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #050814;
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(29, 78, 216, 0.28), transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(250, 204, 21, 0.14), transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.9), #050814);
+    }
+    .grid-overlay {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .card-btn {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-btn:hover {
+      transform: translateY(-3px) scale(1.01);
+    }
+    .card-btn:active {
+      transform: translateY(0) scale(0.985);
+    }
+    #qrcode img,
+    #qrcode canvas {
+      margin: 0 auto;
+      border-radius: 12px;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .modal-backdrop {
+      transition: opacity 0.22s ease;
+    }
+    .modal-panel {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen text-white flex flex-col items-center justify-center relative overflow-x-hidden px-4 py-10">
+  <div class="grid-overlay fixed inset-0 pointer-events-none"></div>
+
+  <main class="relative z-10 w-full max-w-md mx-auto flex flex-col items-center">
+    <div class="w-full rounded-3xl bg-slate-900/70 backdrop-blur-xl border border-blue-500/20 shadow-[0_20px_60px_rgba(0,0,0,0.65)] p-6 sm:p-8">
+      <header class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-400/10 border border-yellow-400/30 text-yellow-300 text-xs font-semibold tracking-wider uppercase mb-4">
+          <span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span>
+          Official Gaming Hub
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-black tracking-tight bg-gradient-to-r from-white via-blue-200 to-yellow-400 bg-clip-text text-transparent">
+          BEAT THE HOST
+        </h1>
+        <p class="mt-2.5 text-sm sm:text-base text-slate-300/90 font-medium">
+          Choose where you want to follow &amp; watch
+        </p>
+      </header>
+
+      <div class="flex flex-col gap-4">
+        <a
+          href="https://youtube.com/@beatthehosts?si=dmNmr2OolER51WED"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card-btn group flex items-center justify-between w-full p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-red-500/30 hover:border-red-400 shadow-[0_8px_24px_rgba(239,68,68,0.14)] hover:shadow-[0_12px_32px_rgba(239,68,68,0.28)]"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-red-500/15 border border-red-500/30 flex items-center justify-center shrink-0 group-hover:bg-red-500/25 transition-colors">
+              <svg class="w-6 h-6 text-red-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </div>
+            <div class="text-left">
+              <div class="text-base sm:text-lg font-bold text-white leading-tight">YouTube</div>
+              <div class="text-xs sm:text-sm text-slate-400">Watch full episodes &amp; shorts</div>
+            </div>
+          </div>
+          <svg class="w-5 h-5 text-red-400/80 group-hover:translate-x-1 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.facebook.com/share/1AHxEhzWMe/?mibextid=wwXIfr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card-btn group flex items-center justify-between w-full p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-blue-500/35 hover:border-blue-400 shadow-[0_8px_24px_rgba(59,130,246,0.16)] hover:shadow-[0_12px_32px_rgba(59,130,246,0.3)]"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/15 border border-blue-500/30 flex items-center justify-center shrink-0 group-hover:bg-blue-500/25 transition-colors">
+              <svg class="w-6 h-6 text-blue-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </div>
+            <div class="text-left">
+              <div class="text-base sm:text-lg font-bold text-white leading-tight">Facebook</div>
+              <div class="text-xs sm:text-sm text-slate-400">Follow updates &amp; reels</div>
+            </div>
+          </div>
+          <svg class="w-5 h-5 text-blue-400/80 group-hover:translate-x-1 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.instagram.com/beatthehost?evlk=NTFsaHV6dzFjaXJ3&utm_source=qr"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card-btn group flex items-center justify-between w-full p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-fuchsia-500/35 hover:border-pink-400 shadow-[0_8px_24px_rgba(217,70,239,0.16)] hover:shadow-[0_12px_32px_rgba(236,72,153,0.3)]"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-purple-600/30 via-fuchsia-500/30 to-pink-500/30 border border-pink-400/30 flex items-center justify-center shrink-0 group-hover:from-purple-600/45 group-hover:to-pink-500/45 transition-colors">
+              <svg class="w-6 h-6 text-pink-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </div>
+            <div class="text-left">
+              <div class="text-base sm:text-lg font-bold text-white leading-tight">Instagram</div>
+              <div class="text-xs sm:text-sm text-slate-400">Stories, clips &amp; DMs</div>
+            </div>
+          </div>
+          <svg class="w-5 h-5 text-pink-400/80 group-hover:translate-x-1 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800/80 flex flex-col items-center gap-3">
+        <button
+          id="openQrBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600/20 hover:bg-blue-600/35 border border-yellow-400/35 text-yellow-300 text-sm font-semibold transition-all active:scale-95"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+            <path d="M14 14h3v3h-3z"/>
+            <path d="M17 17h4v4h-4z"/>
+            <path d="M14 20h1"/>
+            <path d="M20 14h1"/>
+          </svg>
+          Show QR Code
+        </button>
+        <p class="text-[11px] text-slate-500 tracking-wide uppercase">
+          Beat The Host &bull; Football &amp; Gaming
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <div id="qrModal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 opacity-0">
+    <div id="qrPanel" class="modal-panel w-full max-w-sm rounded-3xl bg-slate-900 border border-blue-500/30 shadow-[0_24px_70px_rgba(0,0,0,0.85)] p-6 transform scale-95 opacity-0">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-lg font-bold text-white">Scan or Download QR</h2>
+        <button id="closeQrBtn" type="button" aria-label="Close modal" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="bg-white rounded-2xl p-4 flex items-center justify-center mb-4 min-h-[232px]">
+        <div id="qrcode"></div>
+      </div>
+
+      <label for="qrUrlInput" class="block text-xs font-semibold text-slate-300 mb-1.5">
+        Page URL (paste your hosted link to update)
+      </label>
+      <div class="flex gap-2 mb-4">
+        <input
+          id="qrUrlInput"
+          type="url"
+          placeholder="https://your-site.netlify.app"
+          class="flex-1 min-w-0 px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 focus:border-yellow-400 focus:outline-none text-sm text-white placeholder-slate-500"
+        />
+        <button
+          id="updateQrBtn"
+          type="button"
+          class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shrink-0 transition-colors active:scale-95"
+        >
+          Update
+        </button>
+      </div>
+
+      <div id="qrStatus" class="hidden text-xs text-center rounded-lg px-3 py-2 mb-3 bg-yellow-400/10 border border-yellow-400/30 text-yellow-300"></div>
+
+      <button
+        id="downloadQrBtn"
+        type="button"
+        class="w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition-all active:scale-95 shadow-lg shadow-yellow-500/20"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download QR Code PNG
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const openQrBtn = document.getElementById('openQrBtn');
+      const closeQrBtn = document.getElementById('closeQrBtn');
+      const qrModal = document.getElementById('qrModal');
+      const qrPanel = document.getElementById('qrPanel');
+      const qrContainer = document.getElementById('qrcode');
+      const qrUrlInput = document.getElementById('qrUrlInput');
+      const updateQrBtn = document.getElementById('updateQrBtn');
+      const downloadQrBtn = document.getElementById('downloadQrBtn');
+      const qrStatus = document.getElementById('qrStatus');
+
+      let qrInstance = null;
+
+      function showStatus(msg) {
+        qrStatus.textContent = msg;
+        qrStatus.classList.remove('hidden');
+        setTimeout(() => qrStatus.classList.add('hidden'), 2800);
+      }
+
+      function renderQR(url) {
+        const value = (url || '').trim();
+        if (!value) {
+          showStatus('Please enter a valid URL.');
+          return;
+        }
+        qrContainer.innerHTML = '';
+        try {
+          if (typeof QRCode !== 'undefined') {
+            qrInstance = new QRCode(qrContainer, {
+              text: value,
+              width: 200,
+              height: 200,
+              colorDark: '#050814',
+              colorLight: '#ffffff',
+              correctLevel: QRCode.CorrectLevel.H
+            });
+          } else {
+            const img = document.createElement('img');
+            img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(value);
+            img.alt = 'Beat The Host QR Code';
+            img.width = 200;
+            img.height = 200;
+            qrContainer.appendChild(img);
+          }
+        } catch (err) {
+          showStatus('Could not generate QR code.');
+        }
+      }
+
+      function openModal() {
+        if (!qrUrlInput.value) {
+          qrUrlInput.value = window.location.href;
+        }
+        renderQR(qrUrlInput.value);
+        qrModal.classList.remove('hidden');
+        qrModal.classList.add('flex');
+        requestAnimationFrame(() => {
+          qrModal.classList.remove('opacity-0');
+          qrPanel.classList.remove('scale-95', 'opacity-0');
+          qrPanel.classList.add('scale-100', 'opacity-100');
+        });
+      }
+
+      function closeModal() {
+        qrModal.classList.add('opacity-0');
+        qrPanel.classList.remove('scale-100', 'opacity-100');
+        qrPanel.classList.add('scale-95', 'opacity-0');
+        setTimeout(() => {
+          qrModal.classList.add('hidden');
+          qrModal.classList.remove('flex');
+        }, 220);
+      }
+
+      openQrBtn.addEventListener('click', openModal);
+      closeQrBtn.addEventListener('click', closeModal);
+      qrModal.addEventListener('click', (e) => {
+        if (e.target === qrModal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !qrModal.classList.contains('hidden')) closeModal();
+      });
+
+      updateQrBtn.addEventListener('click', () => {
+        renderQR(qrUrlInput.value);
+        showStatus('QR code updated.');
+      });
+
+      qrUrlInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          renderQR(qrUrlInput.value);
+          showStatus('QR code updated.');
+        }
+      });
+
+      downloadQrBtn.addEventListener('click', () => {
+        try {
+          const canvas = qrContainer.querySelector('canvas');
+          const img = qrContainer.querySelector('img');
+          let dataUrl = '';
+
+          if (canvas) {
+            dataUrl = canvas.toDataURL('image/png');
+          } else if (img && img.src) {
+            dataUrl = img.src;
+          }
+
+          if (!dataUrl) {
+            showStatus('Generate the QR code first.');
+            return;
+          }
+
+          const link = document.createElement('a');
+          link.href = dataUrl;
+          link.download = 'beat-the-host-qr.png';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        } catch (err) {
+          showStatus('Download failed. Try saving the QR image directly.');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
